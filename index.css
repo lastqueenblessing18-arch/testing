@@ -1,0 +1,33 @@
+.hero-section{
+    place-content: center;
+}
+.image_box{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: thin solid;
+    overflow: hidden;
+}
+.image_box img{
+    object-fit: cover;
+    width: 100px;
+    height: 100%;
+
+}
+.container .row .card{
+    font-size: smaller;
+}
+.hero{
+    height: 300px;
+}
+.container-fluid .row p{
+    font-size: x-small;
+    /* margin: 0%; */
+}
+.container-fluid .row button{
+    background-color: white;
+    border-radius: 10px;
+}
+.container-fluid .row h6{
+    text-transform: capitalize;
+}
